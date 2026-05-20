@@ -4,10 +4,12 @@ Must have:
 - I want to have different workspaces for different activity contexts. Workspaces can only store projects, not even other workspaces, projects cannot store workspaces and other projects
 - I want to create and manage multiple projects in those workspaces
 - I want the interface to surface relevant content and actions contextually, so I'm not looking at empty states
+
 Should have:
 - I want to customize profile
 - I want to customize application view
 - I want to search the contents of a file or filter with meta data
+
 In the future:
 - I want to customize profile appearance for different contexts
 - I want to have friends, chat and exchange
@@ -22,8 +24,10 @@ Must have:
 - I want to set deadlines to tasks to keep in mind the priority
 - I want to set different statuses and tags to different tasks to potentially group them by modules/chapters
 - I want to have overview of dates - events, meetups, lectures, seminars, deadlines and holidays
+
 Should have:
 - I want to keep statistics of relevant for me information - grades, credit points pro semester or exam results
+
 In the future:
 - I want a more customizable and automatic calendar tool (not adding every single event manually)
 - I want to create flash-cards for studying
@@ -40,9 +44,11 @@ Must have:
 - I want to have overview of dates like networking events, team meetings, events we organize or deadlines
 - I want to set tasks/goals
 - I want those tasks to be configurable - to set their start and finish dates, descriptions, possible sub-steps and status/tags
+
 Should have:
 - I want to keep track of possible statistics
 - I want a Kanban board to see progress and work agile
+
 In the future:
 - I want to add other documents, pdfs or images
 - I want to invite other members
@@ -61,10 +67,12 @@ Must have:
 - I want to create tasks and goals (not necessarily issues)
 - I want to have overview of dates for events, delivery deadlines, networking events
 - I want to keep in track and create graphs for relevant statistics
+
 Should have:
 - I want to make issues expandable to add details - start dates, deadlines, assignee (just names), tasks, steps, additional information
 - I want to manually prioritize the issues
 - I want to manage teams and assign them work - add tags in notes or assign tasks/issues (not real people)
+
 In the future:
 - I want to invite other members (real profiles)
 - I want to assign them to teams or roles (real profiles)
